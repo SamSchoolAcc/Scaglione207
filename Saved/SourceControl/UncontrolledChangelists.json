@@ -1,0 +1,17 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone2/Content/Test.umap",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone2/Content/Player/PlayerChar_BP.uasset",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone2/Content/Player/PlayerProj_BP.uasset",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone2/Content/Player/Projectile_MAT.uasset",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone2/Content/Player/PlayerCont_BP.uasset",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone2/Content/Player/ArenaMode.uasset"
+			]
+		}
+	]
+}
