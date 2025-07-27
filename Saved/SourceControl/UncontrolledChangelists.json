@@ -10,7 +10,21 @@
 				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone2/Content/Player/PlayerProj_BP.uasset",
 				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone2/Content/Player/Projectile_MAT.uasset",
 				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone2/Content/Player/PlayerCont_BP.uasset",
-				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone2/Content/Player/ArenaMode.uasset"
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone2/Content/Player/ArenaMode.uasset",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone3/Content/AI/AIChar_BP.uasset",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone3/Content/AI/AICont_BP.uasset",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone3/Content/AI/AI_BB.uasset",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone3/Content/AI/Tasks/Wander.uasset",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone3/Content/AI/AI_BT.uasset",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone3/Content/Test.umap",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone3/Content/Player/PlayerProj_BP.uasset",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone3/Content/AI/AIProj_BP.uasset",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone3/Content/AI/Tasks/Focus.uasset",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone3/Content/AI/Tasks/MoveToLocation.uasset",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone3/Content/AI/Tasks/Shoot.uasset",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone3/Content/AI/Tasks/StopShooting.uasset",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone3/Content/Player/PlayerChar_BP.uasset",
+				"C:/Users/samsc/Downloads/GAM 207 Projects/FinalP1Milestone3/Content/Spawner/SpawnPoint.uasset"
 			]
 		}
 	]
